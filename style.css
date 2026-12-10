@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 
@@ -385,3 +386,392 @@ body.dark .contact-details a {
         padding: 12px 20px;
     }
 }
+=======
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #f8f3ff;
+    color: #352344;
+    line-height: 1.7;
+    transition: 0.4s;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #542477;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav h2 {
+    color: white;
+    font-size: 24px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #e5c4ff;
+}
+
+#themeBtn {
+    padding: 9px 13px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+/* SECTIONS */
+
+section {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(80, 30, 120, 0.10);
+    border: 1px solid #eadbfa;
+    transition: 0.3s;
+}
+
+section h1 {
+    color: #7029a5;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #e7d3fa;
+    padding-bottom: 12px;
+}
+
+section h2 {
+    color: #542477;
+    margin: 12px 0;
+    font-size: 19px;
+}
+
+section p {
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+/* HOME */
+
+#home {
+    max-width: 100%;
+    margin: 0;
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #542477, #9760c2, #d6a9f2);
+    border-radius: 0;
+    border: none;
+}
+
+#home .welcome {
+    letter-spacing: 4px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#home h1 {
+    color: white;
+    font-size: 42px;
+    border: none;
+}
+
+#home h1 span {
+    color: #ffe0ff;
+}
+
+#home h2 {
+    color: white;
+    font-size: 22px;
+}
+
+#home p {
+    color: white;
+}
+
+/* BUTTONS */
+
+.main-btn,
+.project-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    background: #7029a5;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#home .main-btn {
+    background: white;
+    color: #7029a5;
+}
+
+.main-btn:hover,
+.project-btn:hover {
+    background: #d8b3f5;
+    color: #542477;
+    transform: translateY(-3px);
+}
+
+/* CARDS */
+
+.card {
+    background: #faf6ff;
+    padding: 22px;
+    border-radius: 12px;
+    border-left: 5px solid #9b59b6;
+    margin: 18px 0;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px #54247722;
+}
+
+/* SKILLS */
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+.skill {
+    background: #ead8fa;
+    color: #542477;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #7029a5;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* CERTIFICATES */
+
+.certificate-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.certificate-card {
+    background: #faf6ff;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px #54247722;
+}
+
+.certificate-card h2 {
+    font-size: 16px;
+}
+
+.certificate-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #e5d0f8;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* CONTACT */
+
+.contact-details {
+    background: #faf6ff;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.contact-details a {
+    color: #8736b5;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+/* LINKS */
+
+a {
+    transition: 0.3s;
+}
+
+/* FOOTER */
+
+footer {
+    background: #542477;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* ANIMATIONS */
+
+section.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+section.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* BACK TO TOP */
+
+#topButton {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #7029a5;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+    z-index: 1001;
+}
+
+#topButton:hover {
+    background: #a34bc7;
+}
+
+/* DARK MODE */
+
+body.dark {
+    background: #1c1425;
+    color: #eee;
+}
+
+body.dark section {
+    background: #30213d;
+    color: #eee;
+    border-color: #65417d;
+}
+
+body.dark section h1,
+body.dark section h2 {
+    color: #e2baff;
+}
+
+body.dark .card,
+body.dark .certificate-card,
+body.dark .contact-details {
+    background: #493258;
+}
+
+body.dark .skill {
+    background: #65417d;
+    color: white;
+}
+
+body.dark .contact-details a {
+    color: #e2baff;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 750px) {
+
+    nav {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    section {
+        margin: 20px 12px;
+        padding: 22px;
+    }
+
+    section h1 {
+        font-size: 24px;
+    }
+
+    section h2 {
+        font-size: 16px;
+    }
+
+    #home h1 {
+        font-size: 29px;
+    }
+
+    #home h2 {
+        font-size: 17px;
+    }
+
+    .certificate-container {
+        grid-template-columns: 1fr;
+    }
+
+    .skill {
+        padding: 12px 20px;
+    }
+}
+>>>>>>> 3b31144238b3d4ee38f4248743e8c592c24e631d

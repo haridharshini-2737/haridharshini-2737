@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -16,9 +16,11 @@
 
     <!-- Navigation Bar -->
     <nav>
-        <h2>Haridharshini.</h2>
+        <h2 class="logo">Haridharshini.</h2>
 
-        <div class="nav-links">
+        <button id="menuBtn" aria-label="Open navigation">☰</button>
+
+        <div class="nav-links" id="navLinks">
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#education">Education</a>
@@ -30,7 +32,7 @@
             <a href="#contact">Contact</a>
         </div>
 
-        <button id="themeBtn">🌙</button>
+        <button id="themeBtn" aria-label="Toggle theme">🌙</button>
     </nav>
 
 
@@ -39,7 +41,7 @@
 
         <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-        <h1>Hi, I'm <span>Haridharshini S</span></h1>
+        <h1>Hi, I'm <span>Haridharshini S.</span></h1>
 
         <h2>Second-Year B.Sc Computer Technology Student</h2>
 
@@ -58,29 +60,31 @@
 
         <h1>About Me</h1>
 
-        <p>Hello! I am Haridharshini S.</p>
+        <div class="card">
+            <p>Hello! I am Haridharshini S.</p>
 
-        <p>
-            A B.Sc Computer Technology student at
-            PSG College of Arts and Science.
-        </p>
+            <p>
+                A B.Sc Computer Technology student at
+                PSG College of Arts and Science.
+            </p>
 
-        <p>
-            I am interested in web development and programming.
-        </p>
+            <p>
+                I am interested in web development and programming.
+            </p>
 
-        <p>
-            I have basic knowledge of HTML, Python, Java and C.
-        </p>
+            <p>
+                I have basic knowledge of HTML, Python, Java and C.
+            </p>
 
-        <p>
-            I enjoy learning new technologies and improving
-            my technical skills.
-        </p>
+            <p>
+                I enjoy learning new technologies and improving
+                my technical skills.
+            </p>
 
-        <p>
-            My goal is to become a skilled IT professional.
-        </p>
+            <p>
+                My goal is to become a skilled IT professional.
+            </p>
+        </div>
 
     </section>
 
@@ -90,340 +94,24 @@
 
         <h1>Education</h1>
 
-        <div class="card">
-            <h2>PSG College of Arts and Science</h2>
+        <div class="education-container">
 
-            <p><b>Course:</b> B.Sc Computer Technology</p>
+            <div class="card">
+                <h2>PSG College of Arts and Science</h2>
 
-            <p><b>Joined:</b> 2025</p>
-
-            <p><b>Expected Graduation:</b> 2028</p>
-
-            <div class="education-card">
-    <h3>Higher Secondary Education</h3>
-    <h4>Avinashilingam Higher Secondary School for Girls</h4>
-    <p>Studied from 6th to 12th Standard</p>
-    <p>Duration: 2018 - 2025</p>
-</div>
-
-            
-        </div>
-
-    </section>
-
-
-    <!-- Technical Skills -->
-    <section id="skills">
-
-        <h1>Technical Skills</h1>
-
-        <div class="skills-container">
-
-            <div class="skill">HTML  ⭐⭐⭐☆☆</div>
-            <div class="skill">Python ⭐⭐⭐☆☆ </div>
-            <div class="skill">Java ⭐⭐⭐☆☆</div>
-            <div class="skill">DBMS ⭐⭐⭐☆☆</div>
-            <div class="skill">Web Designing ⭐⭐⭐⭐☆ </div>
-            <div class="skill">C Programming  ⭐⭐⭐☆☆</div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Projects -->
-    <section id="projects">
-
-        <h1>My Projects</h1>
-
-        <div class="card">
-
-            <h2>Student Registration Form</h2>
-
-            <p>
-                Developed a basic student registration form using HTML,
-                including input fields, radio buttons, checkboxes,
-                and dropdown menus.
-            </p>
-
-            <a href="StudentRegistrationForm.html"
-               target="_blank" class="project-btn">
-               View Project
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- Achievements -->
-    <section id="achievements">
-
-        <h1>My Achievements</h1>
-
-        <div class="card">
-            <h2>🏆 1st Prize - TechNova</h2>
-
-            <p>
-                Secured First Prize in an event conducted at TechNova,
-                demonstrating skills, confidence and active participation.
-            </p>
-        </div>
-
-        <div class="card">
-            <h2>🏆 1st Prize - Technical Hunt</h2>
-
-            <p>
-                Secured First Prize in the Technical Hunt competition,
-                showcasing technical knowledge, problem-solving skills
-                and quick thinking.
-            </p>
-        </div>
-
-        <div class="card">
-            <h2>🥉 3rd Prize - Protofest</h2>
-
-            <p>
-                Secured Third Prize in Protofest, showcasing creativity,
-                technical knowledge and problem-solving skills.
-            </p>
-        </div>
-
-    </section>
-
-
-    <!-- Certificates -->
-    <section id="certificates">
-
-        <h1>My Certificates</h1>
-
-        <div class="certificate-container">
-
-            <div class="certificate-card">
-                <h2>Social Awareness Certificate</h2>
-                <img src="certificate-1/certificate.jpg"
-                     alt="Social Awareness Certificate">
+                <p><b>Course:</b> B.Sc Computer Technology</p>
+                <p><b>Joined:</b> 2025</p>
+                <p><b>Expected Graduation:</b> 2028</p>
+                <p>Currently Pursuing</p>
             </div>
 
-            <div class="certificate-card">
-                <h2>Web Designing Certificate</h2>
-                <img src="web-designing-certificate-/web designing certificate _page-0001.jpg"
-                     alt="Web Designing Certificate">
+            <div class="card">
+                <h2>Avinashilingam Higher Secondary School for Girls</h2>
+
+                <p><b>Education:</b> Classes 6 - 12</p>
+                <p>School Education</p>
             </div>
 
-            <div class="certificate-card">
-                <h2>Tech Expo Certificate</h2>
-                <img src="tech-expo-certificate-/tech expo certificate _page-0001.jpg"
-                     alt="Tech Expo Certificate">
-            </div>
-
-            <div class="certificate-card">
-                <h2>Technical Hunt Certificate</h2>
-                <img src="technical-hunt-certificate-/technical hunt certificate _page-0001.jpg"
-                     alt="Technical Hunt Certificate">
-            </div>
-
-            <div class="certificate-card">
-                <h2>Protofest Certificate</h2>
-                <img src="protofest-certificate-/protofest certificate _page-0001.jpg"
-                     alt="Protofest Certificate">
-            </div>
-
-            <div class="certificate-card">
-                <h2>NPTEL Certificate</h2>
-                <img src="nptel-hari/nptel hari_page-0001.jpg"
-                     alt="NPTEL Certificate">
-            </div>
-
-            <div class="certificate-card">
-                <h2>SIH Hackathon Certificate</h2>
-                <img src="sih-hackathon-certificate-/sih hackathon certificate _page-0001.jpg"
-                     alt="SIH Hackathon Certificate">
-            </div>
-
-            <div class="certificate-card">
-                <h2>TechNova Certificate</h2>
-                <img src="technova-certificate-/technova certificate _page-0001.jpg"
-                     alt="TechNova Certificate">
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Experience -->
-    <section id="experience">
-
-        <h1>Experience</h1>
-
-        <div class="card">
-
-            <h2>Part-Time Tutor</h2>
-
-            <p>
-                I teach a group of around 12 students
-                through evening classes.
-            </p>
-
-            <p><b>Duration:</b> 6:30 PM - 8:30 PM</p>
-
-            <p>
-                <b>Skills:</b>
-                Communication, Leadership and Time Management
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- Contact -->
-    <section id="contact">
-
-        <h1>Contact Me</h1>
-
-        <div class="contact-details">
-
-            <p>
-                <b>Email:</b>
-                <a href="mailto:haridharshini2703@gmail.com">
-                Send Me an Email
-            </a>
-            </p>
-
-            <p>
-                <b>LinkedIn:</b>
-                <a href="https://www.linkedin.com/in/haridharshini-s-a68421394/"
-                   target="_blank">
-                    Visit LinkedIn Profile
-                </a>
-            </p>
-
-            <p>
-                <b>GitHub:</b>
-                <a href="https://github.com/haridharshini-2737" target="_blank">
-                 Visit My GitHub
-                 </a>
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Haridharshini S. All Rights Reserved.</p>
-        <p>Designed with HTML, CSS and JavaScript 💜</p>
-    </footer>
-
-
-    <!-- Back to Top -->
-    <button id="topButton">↑</button>
-
-</body>
-</html>
-=======
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Haridharshini | Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-</head>
-
-<body>
-
-    <!-- Navigation Bar -->
-    <nav>
-        <h2>Haridharshini.</h2>
-
-        <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#achievements">Achievements</a>
-            <a href="#certificates">Certificates</a>
-            <a href="#experience">Experience</a>
-            <a href="#contact">Contact</a>
-        </div>
-
-        <button id="themeBtn">🌙</button>
-    </nav>
-
-
-    <!-- Home Section -->
-    <section id="home">
-
-        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
-
-        <h1>Hi, I'm <span>Haridharshini S</span></h1>
-
-        <h2>Second-Year B.Sc Computer Technology Student</h2>
-
-        <p>
-            Interested in Web Development and Programming.
-            Passionate about learning new technologies.
-        </p>
-
-        <a href="#about" class="main-btn">Explore My Portfolio</a>
-
-    </section>
-
-
-    <!-- About Me -->
-    <section id="about">
-
-        <h1>About Me</h1>
-
-        <p>Hello! I am Haridharshini S.</p>
-
-        <p>
-            A B.Sc Computer Technology student at
-            PSG College of Arts and Science.
-        </p>
-
-        <p>
-            I am interested in web development and programming.
-        </p>
-
-        <p>
-            I have basic knowledge of HTML, Python, Java and C.
-        </p>
-
-        <p>
-            I enjoy learning new technologies and improving
-            my technical skills.
-        </p>
-
-        <p>
-            My goal is to become a skilled IT professional.
-        </p>
-
-    </section>
-
-
-    <!-- Education -->
-    <section id="education">
-
-        <h1>Education</h1>
-
-        <div class="card">
-            <h2>PSG College of Arts and Science</h2>
-
-            <p><b>Course:</b> B.Sc Computer Technology</p>
-
-            <p><b>Joined:</b> 2025</p>
-
-            <p><b>Expected Graduation:</b> 2028</p>
         </div>
 
     </section>
@@ -465,7 +153,7 @@
 
             <a href="StudentRegistrationForm.html"
                target="_blank" class="project-btn">
-               View Project
+                View Project
             </a>
 
         </div>
@@ -478,32 +166,35 @@
 
         <h1>My Achievements</h1>
 
-        <div class="card">
-            <h2>🏆 1st Prize - TechNova</h2>
+        <div class="achievement-container">
 
-            <p>
-                Secured First Prize in an event conducted at TechNova,
-                demonstrating skills, confidence and active participation.
-            </p>
-        </div>
+            <div class="card">
+                <h2>🏆 1st Prize - TechNova</h2>
 
-        <div class="card">
-            <h2>🏆 1st Prize - Technical Hunt</h2>
+                <p>
+                    Secured First Prize in an event conducted at TechNova,
+                    demonstrating skills, confidence and active participation.
+                </p>
+            </div>
 
-            <p>
-                Secured First Prize in the Technical Hunt competition,
-                showcasing technical knowledge, problem-solving skills
-                and quick thinking.
-            </p>
-        </div>
+            <div class="card">
+                <h2>🏆 1st Prize - Technical Hunt</h2>
 
-        <div class="card">
-            <h2>🥉 3rd Prize - Protofest</h2>
+                <p>
+                    Secured First Prize in the Technical Hunt competition,
+                    showcasing technical knowledge and problem-solving skills.
+                </p>
+            </div>
 
-            <p>
-                Secured Third Prize in Protofest, showcasing creativity,
-                technical knowledge and problem-solving skills.
-            </p>
+            <div class="card">
+                <h2>🥉 3rd Prize - Protofest</h2>
+
+                <p>
+                    Secured Third Prize in Protofest, showcasing creativity,
+                    technical knowledge and problem-solving skills.
+                </p>
+            </div>
+
         </div>
 
     </section>
@@ -518,49 +209,49 @@
 
             <div class="certificate-card">
                 <h2>Social Awareness Certificate</h2>
-                <img src="certificate-1/certificate.jpg"
+                <img src="certificate.jpg"
                      alt="Social Awareness Certificate">
             </div>
 
             <div class="certificate-card">
                 <h2>Web Designing Certificate</h2>
-                <img src="web-designing-certificate-/web designing certificate _page-0001.jpg"
+                <img src="web designing certificate _page-0001.jpg"
                      alt="Web Designing Certificate">
             </div>
 
             <div class="certificate-card">
                 <h2>Tech Expo Certificate</h2>
-                <img src="tech-expo-certificate-/tech expo certificate _page-0001.jpg"
+                <img src="tech expo certificate _page-0001.jpg"
                      alt="Tech Expo Certificate">
             </div>
 
             <div class="certificate-card">
                 <h2>Technical Hunt Certificate</h2>
-                <img src="technical-hunt-certificate-/technical hunt certificate _page-0001.jpg"
+                <img src="technical hunt certificate _page-0001.jpg"
                      alt="Technical Hunt Certificate">
             </div>
 
             <div class="certificate-card">
                 <h2>Protofest Certificate</h2>
-                <img src="protofest-certificate-/protofest certificate _page-0001.jpg"
+                <img src="protofest certificate _page-0001.jpg"
                      alt="Protofest Certificate">
             </div>
 
             <div class="certificate-card">
                 <h2>NPTEL Certificate</h2>
-                <img src="nptel-hari/nptel hari_page-0001.jpg"
+                <img src="nptel hari_page-0001.jpg"
                      alt="NPTEL Certificate">
             </div>
 
             <div class="certificate-card">
                 <h2>SIH Hackathon Certificate</h2>
-                <img src="sih-hackathon-certificate-/sih hackathon certificate _page-0001.jpg"
+                <img src="sih hackathon certificate _page-0001.jpg"
                      alt="SIH Hackathon Certificate">
             </div>
 
             <div class="certificate-card">
                 <h2>TechNova Certificate</h2>
-                <img src="technova-certificate-/technova certificate _page-0001.jpg"
+                <img src="technova certificate _page-0001.jpg"
                      alt="TechNova Certificate">
             </div>
 
@@ -583,7 +274,7 @@
                 through evening classes.
             </p>
 
-            <p><b>Duration:</b> 6:30 PM - 8:30 PM</p>
+            <p><b>Timing:</b> 6:30 PM - 8:30 PM</p>
 
             <p>
                 <b>Skills:</b>
@@ -605,23 +296,24 @@
             <p>
                 <b>Email:</b>
                 <a href="mailto:haridharshini2703@gmail.com">
-    Send Me an Email
-</a>
+                    haridharshini2703@gmail.com
+                </a>
             </p>
 
             <p>
                 <b>LinkedIn:</b>
                 <a href="https://www.linkedin.com/in/haridharshini-s-a68421394/"
-                   target="_blank">
+                   target="_blank" rel="noopener noreferrer">
                     Visit LinkedIn Profile
                 </a>
             </p>
 
             <p>
                 <b>GitHub:</b>
-                <a href="https://github.com/haridharshini-2737" target="_blank">
-                 Visit My GitHub
-                 </a>
+                <a href="https://github.com/haridharshini-2737"
+                   target="_blank" rel="noopener noreferrer">
+                    Visit GitHub Profile
+                </a>
             </p>
 
         </div>
@@ -631,14 +323,13 @@
 
     <!-- Footer -->
     <footer>
-        <p>© 2026 Haridharshini S. All Rights Reserved.</p>
+        <p>© <span id="year"></span> Haridharshini S. All Rights Reserved.</p>
         <p>Designed with HTML, CSS and JavaScript 💜</p>
     </footer>
 
 
     <!-- Back to Top -->
-    <button id="topButton">↑</button>
+    <button id="topButton" aria-label="Back to top">↑</button>
 
 </body>
 </html>
->>>>>>> 3b31144238b3d4ee38f4248743e8c592c24e631d
